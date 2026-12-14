@@ -45,6 +45,8 @@ pip install -r requirements.txt
 
 The encryption key (secret.key) is generated locally on first import. It is ignored by Git and must remain available to both the Flask process and socket server. Do not share it publicly.
 
+**Important key-rotation note:** the key included in the original project material was exposed in the conversation. Do not reuse it. If you have an old local \`secret.key\` from that original project, delete it before running this revised version; a fresh key will be generated automatically. The old sample \`users.json\` and \`token_store.json\` were also intentionally not included. Register fresh accounts and create a new administrator using the steps below.
+
 Set a unique Flask session secret before starting the app. Example for Windows PowerShell:
 
 ~~~powershell
