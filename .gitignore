@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+secret.key
+users.json
+token_store.json
+*.tmp
+.pytest_cache/
+.coverage
